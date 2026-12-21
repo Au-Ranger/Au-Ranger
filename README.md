@@ -5,7 +5,7 @@ You can call me <b>Mugen, Au-Ranger, or Thesaurus</b>, whichever one you like (â
 I am an aspiring engineer, currently honing my skills in programming languages, web development, database management, and more!
 </div>  
 
-<p><i> P.S: currently in hiatus:)</i></p>
+<p><i> P.S: currently in hiatus + :)</i></p>
 
 # My Current Tech Stack:
 
